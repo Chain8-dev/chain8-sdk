@@ -13,7 +13,7 @@ edition = "2024"
 license = "Apache-2.0"
 
 [dependencies]
-sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.0.10", default-features = false }
+sentin8 = { git = "https://github.com/Sentin8/sentin8-sdk", tag = "sdk-v1.0.14", default-features = false }
 sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "tls-native-tls", "postgres", "uuid", "json"] }
 uuid = "1"
 serde_json = "1"

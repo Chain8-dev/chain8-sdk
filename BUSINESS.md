@@ -8,7 +8,7 @@ SPDX-License-Identifier: Apache-2.0
 # Chain8:SDK - Business Requirements & Functionality
 
 > Audience: product owners, business analysts, integration teams. For
-> architecture read [README.md](README.md); for wire-level detail read
+> architecture read [README.md](https://github.com/Chain8-dev/chain8-sdk/blob/main/README.md); for wire-level detail read
 > [DESIGN.md](DESIGN.md).
 
 ## 1. Business Purpose

@@ -33,8 +33,8 @@ pub enum Action {
     Mint {
         holder: u64,
         units: u64,
-        ledger: u64,
-        posting: u64,
+        source: u64,
+        reference: u64,
         snapshot: u64,
     },
     Transfer {
